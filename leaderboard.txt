@@ -1,8 +1,1 @@
-210 Kim
-190 Kim
-170 BOSS
-140 yes
-90 BOSS
-60 Kim
-40 Player
-10 h
+130 Kim
